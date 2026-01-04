@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inces Zahra Special Display</title>
+    <style>
+        /* Pengaturan Latar Belakang */
+        body {
+            background-color: #ffc0cb; /* Pink muda */
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Courier New', Courier, monospace;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Foto Dekorasi di Pinggir */
+        .decor {
+            position: absolute;
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 3px solid rgb(193, 188, 188);
+            object-fit: cover;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            animation: float 5s ease-in-out infinite;
+        }
+
+        /* Animasi Melayang untuk Foto Pinggir */
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(10deg); }
+        }
+
+        /* Wadah Utama Program */
+        .window {
+            width: 350px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            overflow: hidden;
+            z-index: 10;
+            border: 4px solid #f8a5c2;
+        }
+
+        /* Header Window */
+        .window-header {
+            background: #f8a5c2;
+            padding: 10px;
+            text-align: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Kontainer Foto Hati */
+        .heart-container {
+            width: 250px;
+            height: 250px;
+            margin: 20px auto;
+            position: relative;
+            /* Animasi Berdenyut */
+            animation: heartbeat 1.5s infinite;
+        }
+
+        .heart-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            /* Memotong Foto Menjadi Bentuk Hati */
+            clip-path: path('M125,45 C145,10 215,10 215,85 C215,150 125,215 125,215 C125,215 35,150 35,85 C35,10 105,10 125,45');
+        }
+
+        /* Animasi Jantung Berdenyut */
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+            100% { transform: scale(1); }
+        }
+
+        /* Area Coding di dalam Window */
+        .code-area {
+            background: #fff5f7;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            color: #d63384;
+            line-height: 1.4;
+        }
+
+        .keyword { color: #c50202; }
+        .string { color: #e674a9; }
+    </style>
+</head>
+<body>
+
+    <img src="WhatsApp Image 2026-01-04 at 20.45.14.jpeg" class="decor" style="top: 5%; left: 5%; animation-delay: 0s;">
+    <img src="WhatsApp Image 2026-01-04 at 20.45.14.jpeg" class="decor" style="top: 15%; right: 10%; animation-delay: 1s;">
+    <img src="WhatsApp Image 2026-01-04 at 20.45.14.jpeg" class="decor" style="bottom: 10%; left: 8%; animation-delay: 2s;">
+    <img src="WhatsApp Image 2026-01-04 at 20.45.14.jpeg" class="decor" style="bottom: 5%; right: 5%; animation-delay: 3s;">
+    <img src="WhatsApp Image 2026-01-04 at 20.45.14.jpeg" class="decor" style="top: 40%; left: 2%; animation-delay: 1.5s;">
+    <img src="WhatsApp Image 2026-01-04 at 20.45.14.jpeg" class="decor" style="top: 45%; right: 5%; animation-delay: 0.5s;">
+
+    <div class="window">
+        <div class="window-header">
+            "inces zahra"
+        </div>
+        
+        <div class="heart-container">
+            <img src="WhatsApp Image 2026-01-04 at 20.45.14.jpeg" alt="Foto Inces Zahra">
+        </div>
+
+        <div class="code-area">
+            <span class="keyword">Zahra</span><br>
+           <span class="keyword">manusia tomat yang lemah lembut ✨</span><br>
+            <span class="keyword">-MUL</span>
+            
+        </div>
+    </div>
+
+</body>
+</html>
